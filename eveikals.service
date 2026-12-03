@@ -1,0 +1,11 @@
+[Unit]
+Description=Demo e-veikals (macibu vide)
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/python3 /opt/eveikals/eveikals.py
+Restart=always
+SyslogIdentifier=eveikals
+
+[Install]
+WantedBy=multi-user.target
